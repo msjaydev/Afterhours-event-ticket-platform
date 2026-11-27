@@ -1,0 +1,53 @@
+
+/* AFTERHOURS dashboard workspace */
+#accountPage.dashboard-active .account-page-main{display:block;padding:0;min-height:calc(100vh - 145px)}
+#accountPage.dashboard-active .account-page-card{width:100%;max-width:none;min-height:calc(100vh - 145px);padding:0;background:#f7f7f3;border:0}
+.dash-layout{display:grid;grid-template-columns:248px minmax(0,1fr);min-height:calc(100vh - 145px);background:#f7f7f3}
+.dash-sidebar{position:sticky;top:0;height:calc(100vh - 145px);min-height:620px;background:#191a16;color:#fff;padding:30px 19px;display:flex;flex-direction:column}
+.dash-brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:'Space Grotesk',sans-serif;font-size:15px;font-weight:700;letter-spacing:-.5px;padding:4px 10px 32px}
+.dash-brand .brand-mark{background:var(--lime);color:#191a16;width:30px;height:30px}
+.dash-side-label{font-size:9px;letter-spacing:1.8px;color:#85877e;font-weight:800;padding:12px 12px}
+.dash-nav{display:flex;align-items:center;gap:13px;color:#b8b9b1;text-decoration:none;padding:13px 14px;border-radius:5px;font-size:12px;margin:3px 0;transition:.2s}
+.dash-nav:hover,.dash-nav.active{background:#303128;color:var(--lime)}
+.dash-nav.active{box-shadow:inset 3px 0 var(--lime)}
+.dash-side-bottom{margin-top:auto;border-top:1px solid #393a32;padding:20px 7px 0;display:flex;align-items:center;gap:11px;font-size:11px}
+.dash-avatar{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--lime);color:#191a16;font-weight:800}
+.dash-side-bottom strong,.dash-side-bottom small{display:block}.dash-side-bottom small{color:#999b91;margin-top:4px;font-size:9px}
+.dash-main{min-width:0;padding:42px clamp(22px,4vw,58px) 60px;max-width:1500px;width:100%;margin:0 auto}
+.dash-main>.eyebrow{margin:3px 0 12px}
+.dash-main>h2{font-family:'Space Grotesk';font-size:clamp(30px,3vw,43px);letter-spacing:-1.8px;margin:0 0 24px}
+.dash-main .dashboard-stats{gap:14px;margin:24px 0}
+.dash-main .dashboard-stats>div{background:#fff;border:1px solid #e7e7df;border-radius:8px;padding:19px 20px;min-height:92px}
+.dash-main .dashboard-stats strong{font-size:27px}
+.dash-main .dashboard-stats span{font-size:10px;letter-spacing:.2px}
+.dash-main .dashboard-actions{margin:20px 0 28px;padding:15px 0;border-top:1px solid #e4e4dc;border-bottom:1px solid #e4e4dc}
+.dash-main .admin-section-title{font-size:21px;margin:36px 0 10px;scroll-margin-top:24px}
+.dash-main .admin-event-card,.dash-main .feature-editor{border:1px solid #e6e6df;border-radius:8px;padding:19px;margin:13px 0;background:#fff}
+.dash-main .admin-row{padding:14px 0}
+.dash-main .form-field input,.dash-main .form-field textarea,.dash-main .form-field select{border-radius:5px;border-color:#deded5;background:#fff}
+.dash-main .btn{border-radius:5px}
+.dash-main .managed-feature-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.dash-mobile-top{display:none}
+.dash-main [id^="admin"]{scroll-margin-top:25px}
+@media(max-width:900px){.dash-layout{grid-template-columns:205px minmax(0,1fr)}.dash-sidebar{padding:24px 12px}.dash-main{padding:32px 22px}.dash-main .managed-feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){
+#accountPage.dashboard-active .account-page-main{padding:0}
+#accountPage.dashboard-active .account-page-card{min-height:calc(100vh - 125px)}
+.dash-layout{display:block;min-height:calc(100vh - 125px)}
+.dash-sidebar{position:relative;top:auto;height:auto;min-height:0;padding:10px 14px;display:flex;flex-direction:row;align-items:center;gap:5px;overflow-x:auto;white-space:nowrap}
+.dash-sidebar .dash-brand{padding:0 8px 0 0;font-size:0;gap:0}
+.dash-sidebar .dash-brand .brand-mark{font-size:20px}
+.dash-side-label,.dash-side-bottom{display:none}
+.dash-nav{font-size:0;gap:0;padding:10px 12px;margin:0}
+.dash-nav span{font-size:10px}
+.dash-nav.active{box-shadow:inset 0 -2px var(--lime)}
+.dash-main{padding:26px 16px 42px}
+.dash-main>h2{font-size:30px;margin-bottom:17px}
+.dash-main .dashboard-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.dash-main .dashboard-stats>div{padding:14px;min-height:78px}
+.dash-main .admin-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+.dash-main .admin-event-form{grid-template-columns:1fr}
+.dash-main .managed-feature-grid{grid-template-columns:1fr 1fr}
+.dash-main .admin-ticket-form{grid-template-columns:minmax(0,1fr) 82px auto}
+.dash-main .admin-section-title{font-size:18px;margin-top:28px}
+}
